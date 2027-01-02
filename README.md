@@ -1,6 +1,6 @@
-# Welcome to apexfoxx's corner of GitHub 👋
+# Welcome to Arif Handoko's corner of GitHub 👋
 
-Curious developer exploring systems, tooling, and the web — mostly weekends. Based in Bogor.
+Curious developer exploring systems, tooling, and the web — mostly weekends. Based in Bogor, Indonesia.
 
 <table>
   <tr>
@@ -13,10 +13,10 @@ Curious developer exploring systems, tooling, and the web — mostly weekends. B
         <li>🧪 I prefer boring solutions that work</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/Swift-a855f7?style=for-the-badge&logo=swift&logoColor=white" alt="Swift" />
-        <img src="https://img.shields.io/badge/SwiftUI-a855f7?style=for-the-badge&logoColor=white" alt="SwiftUI" />
-        <img src="https://img.shields.io/badge/CoreData-a855f7?style=for-the-badge&logoColor=white" alt="CoreData" />
-        <img src="https://img.shields.io/badge/Combine-a855f7?style=for-the-badge&logoColor=white" alt="Combine" />
+        <img src="https://img.shields.io/badge/Elixir-cd76da?style=for-the-badge&logo=elixir&logoColor=white" alt="Elixir" />
+        <img src="https://img.shields.io/badge/Redis-cd76da?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+        <img src="https://img.shields.io/badge/Docker-cd76da?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+        <img src="https://img.shields.io/badge/Tailwind-cd76da?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind" />
       </p>
     </td>
     <td width="45%" valign="top">
@@ -28,15 +28,15 @@ Curious developer exploring systems, tooling, and the web — mostly weekends. B
 
 **Currently**
 
-- 🧱 filling in test coverage
-- 📮 answering the easy issues first
-- 🌊 keeping the diff small
+- 🐛 chasing a bug that only shows up on Fridays
+- 🔍 reviewing diffs with coffee
+- 🎧 focus playlist on repeat
 
 ---
 
 <p align="left">
   <img src="https://img.shields.io/github/followers/apexfoxx?label=Followers&style=social" alt="Followers" />
-  <a href="https://github.com/apexfoxx"><img src="https://img.shields.io/badge/GitHub-@apexfoxx-a855f7?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/apexfoxx"><img src="https://img.shields.io/badge/GitHub-@apexfoxx-cd76da?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-<sub>Everything here is a work in progress, including me.</sub>
+<sub>Appreciate you stopping by — issues and pull requests are always welcome.</sub>
